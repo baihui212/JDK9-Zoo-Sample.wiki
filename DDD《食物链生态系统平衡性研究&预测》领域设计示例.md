@@ -35,3 +35,11 @@
 从需求描述中，我们可以很直观地识别一些小的业务域，我们可以成为子域。每个子域整理领域内的词汇表，就可以非常方便地把领域专家和设计开发人员的语言统一起来，形成领域通用语言。
 http://s17.mogucdn.com/p1/170218/idid_ifqtmy3emmydanzsmuzdambqgyyde_1308x750.png
 
+http://s17.mogucdn.com/p1/170218/idid_ifqwgmzwgeytanzsmuzdambqgyyde_838x1058.png
+http://s17.mogucdn.com/p1/170218/idid_ifrtkzrqheytanzsmuzdambqhayde_870x1048.png
+http://s16.mogucdn.com/p1/170218/idid_ie4wgmbvgizdanzsmuzdambqgqyde_872x1052.png
+http://s17.mogucdn.com/p1/170218/idid_ie4tinrshaztanzsmuzdambqgqyde_870x1070.png
+
+
+
+
