@@ -27,6 +27,6 @@
 
 我觉得可以用用例图示的方式。那么我们来看一下《食物链生态系统平衡性研究&预测》领域相关的需求描述用例：
 
-![](http://p1.bqimg.com/567571/3cf3ea560628af31.png)
+![](http://s16.mogucdn.com/p1/170218/idid_ifrtgztbgeygknrsmuzdambqhayde_1606x1238.png)
 
 的
